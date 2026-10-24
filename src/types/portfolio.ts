@@ -1,4 +1,4 @@
-export type ProjectCategory = "Full Stack" | "Backend" | "AI" | "Healthcare" | "Education" | "E-Commerce" | "Marketplace" | "Civic Tech" | "Mobile";
+export type ProjectCategory = "Full Stack" | "Frontend" | "Backend" | "AI" | "Healthcare" | "Education" | "E-Commerce" | "Marketplace" | "Civic Tech" | "Mobile";
 
 export type ProjectSection = {
   title: string;

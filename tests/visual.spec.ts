@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { projects } from "../src/data/projects";
 
 test("portfolio landing page renders professional sections", async ({ page }) => {
   await page.goto("/");
@@ -79,15 +80,15 @@ test("mobile hero portrait meets the section baseline", async ({ page }) => {
 test("project search filters and resets", async ({ page }) => {
   await page.goto("/projects");
   await page.waitForTimeout(300);
-  await expect(page.getByText("15 projects")).toBeVisible();
+  await expect(page.getByText(`${projects.length} projects`, { exact: true })).toBeVisible();
   const projectThumbnails = page.locator("img[alt$=' interface']");
-  await expect(projectThumbnails).toHaveCount(15);
+  await expect(projectThumbnails).toHaveCount(projects.length);
   await expect(projectThumbnails.first()).toHaveClass(/object-contain/);
   expect(await projectThumbnails.first().getAttribute("src")).toContain("q=90");
   await page.getByPlaceholder("Search projects, technologies, or categories").fill("SyntraFix");
   await expect(page.getByText("1 project")).toBeVisible();
   await page.getByRole("button", { name: "Reset filters" }).click();
-  await expect(page.getByText("15 projects")).toBeVisible();
+  await expect(page.getByText(`${projects.length} projects`, { exact: true })).toBeVisible();
 });
 
 test("featured project thumbnails preserve full screenshots", async ({ page }) => {

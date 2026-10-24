@@ -26,6 +26,17 @@ const categories: Record<string, ProjectCategory[]> = {
   "dashboard-pln-awards": ["Full Stack"],
   manajemensid: ["Full Stack"],
   desabakti: ["Full Stack", "Civic Tech"],
+  "noirva-portfolio": ["Frontend"],
+  "noirva-studio": ["Frontend"],
+  "vantra-studio": ["Frontend"],
+  northform: ["Frontend", "E-Commerce"],
+  "lifetime-design": ["Frontend"],
+  "liftco-company": ["Frontend"],
+  "aruna-vertical": ["Frontend"],
+  "liftco-equipment": ["Frontend"],
+  spil: ["Frontend"],
+  "tamara-overseas": ["Frontend"],
+  "wale-adventure": ["Frontend"],
 };
 
 const priorities: Record<string, number> = {

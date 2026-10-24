@@ -75,7 +75,7 @@ export function getCopy(locale: Locale) {
 
 export const categoryLabels: Record<Locale, Record<string, string>> = {
   en: {},
-  id: { "Full Stack": "Full Stack", Backend: "Backend", AI: "AI", Healthcare: "Kesehatan", Education: "Pendidikan", "E-Commerce": "E-Commerce", Marketplace: "Marketplace", "Civic Tech": "Teknologi Sipil", Mobile: "Mobile" },
+  id: { "Full Stack": "Full Stack", Frontend: "Frontend", Backend: "Backend", AI: "AI", Healthcare: "Kesehatan", Education: "Pendidikan", "E-Commerce": "E-Commerce", Marketplace: "Marketplace", "Civic Tech": "Teknologi Sipil", Mobile: "Mobile" },
 };
 
 export function categoryLabel(locale: Locale, category: string) {
