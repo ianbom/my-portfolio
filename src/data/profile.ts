@@ -41,7 +41,7 @@ export const experiences: Experience[] = [
   {
     role: "Freelance Full Stack Web Developer",
     company: "PT. Webcare Indonesia",
-    period: "December 2024 – Present",
+    period: "December 2024 – September 2026",
     location: "Indonesia",
     summary: "Developing and maintaining custom business applications from requirements and process design through deployment and post-implementation support.",
     highlights: ["Delivered or maintained more than five custom websites.", "Built e-commerce, booking, and internal management systems.", "Handled testing, debugging, deployment, server configuration, and maintenance."],
@@ -105,7 +105,7 @@ export function getProfileContent(locale: Locale) {
       { ...expertise[3], title: "Infrastruktur dan Delivery", description: "Deployment aplikasi, konfigurasi server, layanan terkontainerisasi, object storage, pemeliharaan, dan penanganan masalah produksi." },
     ],
     experiences: [
-      { ...experiences[0], role: "Freelance Full Stack Web Developer", period: "Desember 2024 – Sekarang", summary: "Mengembangkan dan memelihara aplikasi bisnis kustom, dari perumusan kebutuhan dan rancangan proses hingga deployment dan dukungan pascaimplementasi.", highlights: ["Membangun atau memelihara lebih dari lima website kustom.", "Mengembangkan sistem e-commerce, booking, dan manajemen internal.", "Menangani pengujian, debugging, deployment, konfigurasi server, dan pemeliharaan."] },
+      { ...experiences[0], role: "Freelance Full Stack Web Developer", period: "Desember 2024 – September 2026", summary: "Mengembangkan dan memelihara aplikasi bisnis kustom, dari perumusan kebutuhan dan rancangan proses hingga deployment dan dukungan pascaimplementasi.", highlights: ["Membangun atau memelihara lebih dari lima website kustom.", "Mengembangkan sistem e-commerce, booking, dan manajemen internal.", "Menangani pengujian, debugging, deployment, konfigurasi server, dan pemeliharaan."] },
       { ...experiences[1], period: "September 2024 – Desember 2024", summary: "Membangun alur verifikasi dana sertifikasi dosen serta API REST yang aman dan terintegrasi dengan aplikasi mobile.", highlights: ["Memangkas waktu proses verifikasi manual lebih dari 50%.", "Melakukan pengujian integrasi API, validasi, debugging, dan analisis akar masalah.", "Men-deploy server pengembangan serta menyiapkan dokumentasi API."] },
       { ...experiences[2], period: "Juli 2024 – Desember 2024", summary: "Mengembangkan aplikasi web dan sistem manajemen klien dengan menerjemahkan kebutuhan bisnis menjadi modul, struktur data, dan integrasi.", highlights: ["Mendukung aplikasi operasional bisnis dan sistem manajemen klien.", "Berkolaborasi melalui Git dan GitHub untuk integrasi serta penyelesaian isu.", "Melakukan pengujian, deployment, pemeliharaan, dan perbaikan bertahap."] },
     ] satisfies Experience[],
