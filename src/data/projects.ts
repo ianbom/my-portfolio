@@ -37,6 +37,7 @@ const categories: Record<string, ProjectCategory[]> = {
   spil: ["Frontend"],
   "tamara-overseas": ["Frontend"],
   "wale-adventure": ["Frontend"],
+  dentalyze: ["AI", "Healthcare", "Full Stack"],
 };
 
 const priorities: Record<string, number> = {
