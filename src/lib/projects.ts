@@ -2180,7 +2180,7 @@ export const projects: Project[] = [
     ],
     githubUrl: "",
     demoUrl: "https://shayda.webcareproject.my.id/",
-    featured: true,
+    featured: false,
     thumbnail: "/shayda/list-product.png",
     titleId: "Shayda Fashion E-Commerce",
     descriptionId: "Website e-commerce fashion muslimah premium dengan katalog produk, checkout, pembayaran online, pengiriman, dan dashboard admin.",
@@ -2852,7 +2852,7 @@ export const projects: Project[] = [
     ],
     githubUrl: "https://github.com/ianbom/Dentalyze",
     demoUrl: "https://dentalyze.web.id",
-    featured: false,
+    featured: true,
     thumbnail: "/projects/dentalyze/cover.jpg",
   },
 ]

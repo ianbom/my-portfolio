@@ -43,10 +43,10 @@ const categories: Record<string, ProjectCategory[]> = {
 const priorities: Record<string, number> = {
   "syntra-ai": 1,
   "dental-clinic": 2,
-  "lms-impact-academy": 3,
-  "sobat-bumi": 4,
-  "warga-usaha": 5,
-  shayda: 6,
+  dentalyze: 3,
+  "lms-impact-academy": 4,
+  "sobat-bumi": 5,
+  "warga-usaha": 6,
 };
 
 function validUrl(url?: string) {
