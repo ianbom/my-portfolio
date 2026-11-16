@@ -11,6 +11,8 @@ test("locale routes render translated content and the header preserves the page"
 
   await activeLanguageButton.click();
   await expect(page).toHaveURL(/\/id$/);
+  await expect(page.locator("html")).toHaveAttribute("lang", "id");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://ianale.vercel.app/id");
   await expect(page.getByRole("heading", { name: "Keahlian Rekayasa Perangkat Lunak" })).toBeVisible();
 
   await page.goto("/id/projects/sobat-bumi");
@@ -19,5 +21,7 @@ test("locale routes render translated content and the header preserves the page"
   if (!(await englishButton.isVisible())) await page.getByRole("button", { name: "Buka menu" }).click();
   await ((await englishButton.isVisible()) ? englishButton : page.locator('[role="dialog"] [role="button"][aria-label="Ganti bahasa ke Inggris"]')).click();
   await expect(page).toHaveURL(/\/en\/projects\/sobat-bumi$/);
+  await expect(page.locator("html")).toHaveAttribute("lang", "en");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://ianale.vercel.app/en/projects/sobat-bumi");
   await expect(page.getByRole("heading", { name: "Overview" })).toBeVisible();
 });

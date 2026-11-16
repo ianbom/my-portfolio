@@ -1,12 +1,12 @@
 import Image from "next/image";
-import { profile } from "@/data/profile";
+import { getProfileContent } from "@/data/profile";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { getCopy, type Locale } from "@/lib/i18n";
 
 export function EducationSection({ locale }: { locale: Locale }) {
   const text = getCopy(locale);
-  const education = locale === "en" ? profile.education : { ...profile.education, degreeEnglish: "Sarjana Terapan Teknik Informatika", period: "Juli 2022 – Juli 2026" };
+  const { education } = getProfileContent(locale).profile;
   return (
     <section className="mx-auto w-full max-w-6xl px-4 py-24">
       <Reveal>

@@ -6,12 +6,14 @@ export function SectionHeading({
   description,
   align = "center",
   className,
+  as: Heading = "h2",
 }: {
   eyebrow?: string;
   title: string;
   description?: string;
   align?: "center" | "left";
   className?: string;
+  as?: "h1" | "h2";
 }) {
   return (
     <div
@@ -28,9 +30,9 @@ export function SectionHeading({
           {eyebrow}
         </span>
       )}
-      <h2 className="bg-linear-to-b from-white to-[#a8a8a8] bg-clip-text text-2xl font-semibold tracking-tight text-transparent sm:text-3xl">
+      <Heading className="bg-linear-to-b from-white to-[#a8a8a8] bg-clip-text text-2xl font-semibold tracking-tight text-transparent sm:text-3xl">
         {title}
-      </h2>
+      </Heading>
       {description && (
         <p className="max-w-2xl text-sm leading-relaxed text-[#a8a8a8] sm:text-base">
           {description}

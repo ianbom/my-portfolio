@@ -10,6 +10,7 @@ import { Tag } from "@/components/ui/tag";
 import { getProjectBySlug, getProjects } from "@/data/projects";
 import { getCopy, isLocale, categoryLabel, locales, type Locale } from "@/lib/i18n";
 import type { ProjectSection as ProjectSectionData } from "@/types/portfolio";
+import { pageMetadata } from "@/lib/seo";
 
 type ProjectPageProps = { params: Promise<{ locale: string; slug: string }> };
 
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
   if (!isLocale(rawLocale)) return {};
   const project = getProjectBySlug(slug, rawLocale);
   if (!project) return {};
-  return { title: project.title, description: project.shortDescription, openGraph: { title: project.title, description: project.shortDescription } };
+  return pageMetadata(rawLocale, `/projects/${project.slug}`, project.title, project.shortDescription);
 }
 
 export default async function LocaleProjectDetailPage({ params }: ProjectPageProps) {

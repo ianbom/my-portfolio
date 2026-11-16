@@ -3,12 +3,13 @@ import { notFound } from "next/navigation";
 import { ExternalLinkIcon, InstagramIcon, LinkedInIcon, MailIcon, MapPinIcon, PhoneIcon } from "@/components/ui/icons";
 import { profile } from "@/data/profile";
 import { getCopy, isLocale } from "@/lib/i18n";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const text = getCopy(locale);
-  return { title: text.nav.contact, description: text.contact.description };
+  return pageMetadata(locale, "/contact", text.nav.contact, text.contact.description);
 }
 
 export default async function LocaleContactPage({ params }: { params: Promise<{ locale: string }> }) {

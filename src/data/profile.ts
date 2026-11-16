@@ -12,13 +12,13 @@ export const profile = {
   phoneHref: "tel:+6281233914116",
   linkedin: "https://www.linkedin.com/in/ian-ale-hansyah-204ab9286/",
   instagram: "https://www.instagram.com/ianale._/",
-  summary: "Full Stack Developer and D4 Teknik Informatika graduate with more than two years of experience delivering web applications from requirements and database design through APIs, frontend implementation, deployment, and maintenance.",
-  heroDescription: "Software Engineer focused on building reliable, scalable digital products from idea to deployment.",
+  summary: "Full Stack Developer and PENS graduate, completing D3 followed by D4 Informatics Engineering, with more than two years of experience delivering web applications from requirements and database design through APIs, frontend implementation, deployment, and maintenance.",
+  heroDescription: "A graduate of Politeknik Elektronika Negeri Surabaya (PENS), completing D3 then D4 Informatics Engineering. First place in OLIVIA Web Technology and third place in KMIPN E-Government, building reliable web applications and AI-powered products.",
   education: {
     institution: "Politeknik Elektronika Negeri Surabaya",
     degree: "D4 Teknik Informatika",
     degreeEnglish: "Applied Bachelor's Degree in Informatics Engineering",
-    period: "July 2022 – July 2026",
+    period: "D3 graduate 2024 · D4 graduate 2026",
     gpa: "3.76/4.00",
   },
 } as const;
@@ -68,9 +68,9 @@ export const experiences: Experience[] = [
 ];
 
 export const achievements: Achievement[] = [
-  { placement: "1st Place", competition: "Olimpiade Vokasi Nasional — Web Technology", organizer: "FPTVI", year: 2026, certificateFile: "/competition/JUARA 1 - Web Technology Competition.pdf" },
+  { placement: "1st Place", competition: "Olimpiade Vokasi Nasional (OLIVIA) — Web Technology", organizer: "FPTVI", year: 2026, certificateFile: "/competition/JUARA 1 - Web Technology Competition.pdf" },
   { placement: "1st Place", competition: "Web Development Technology Innovative Challenge 8.0", organizer: "UNEJ", year: 2025, certificateFile: "/competition/Juara 1 TIC.pdf" },
-  { placement: "3rd Place", competition: "Kompetisi Mahasiswa Informatika Politeknik Nasional — E-Government", organizer: "BAKORMA", year: 2025, certificateFile: "/competition/KMIPN .pdf" },
+  { placement: "3rd Place", competition: "Kompetisi Mahasiswa Informatika Politeknik Nasional (KMIPN) — E-Government", organizer: "BAKORMA", year: 2025, certificateFile: "/competition/KMIPN .pdf" },
   { placement: "1st Place", competition: "Web Development National Competition Silogy Expo", organizer: "UNSIKA", year: 2025, certificateFile: "/competition/Silogy Expo - Ian Ale Hansyah - Web Dev Juara 1_page-0001.pdf" },
 ];
 
@@ -88,9 +88,9 @@ export function getProfileContent(locale: Locale) {
   return {
     profile: {
       ...profile,
-      summary: "Full Stack Developer dan lulusan D4 Teknik Informatika dengan pengalaman lebih dari dua tahun membangun aplikasi web, mulai dari penggalian kebutuhan dan perancangan basis data hingga API, frontend, deployment, dan pemeliharaan.",
-      heroDescription: "Software Engineer yang berfokus membangun produk digital yang andal dan mudah dikembangkan, dari ide hingga siap digunakan.",
-      education: { ...profile.education, degreeEnglish: "Sarjana Terapan Teknik Informatika", period: "Juli 2022 – Juli 2026" },
+      summary: "Full Stack Developer dan lulusan PENS yang menyelesaikan D3 lalu D4 Teknik Informatika, dengan pengalaman lebih dari dua tahun membangun aplikasi web, mulai dari penggalian kebutuhan dan perancangan basis data hingga API, frontend, deployment, dan pemeliharaan.",
+      heroDescription: "Lulusan Politeknik Elektronika Negeri Surabaya (PENS), menyelesaikan D3 lalu D4 Teknik Informatika. Juara 1 OLIVIA Web Technology dan juara 3 KMIPN E-Government, membangun aplikasi web andal dan produk berbasis AI.",
+      education: { ...profile.education, degreeEnglish: "Sarjana Terapan Teknik Informatika", period: "Lulus D3 2024 · Lulus D4 2026" },
     },
     metrics: [
       { value: "2+", label: "Tahun Pengalaman" },

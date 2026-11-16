@@ -16,7 +16,7 @@ export const copy = {
     nav: { home: "Home", projects: "Projects", gallery: "Gallery", contact: "Contact", talk: "Let's Talk", close: "Close menu", closeBackdrop: "Close navigation backdrop", open: "Open menu", explore: "EXPLORE MY WORK" },
     home: {
       heroTitle: "Full Stack Developer building scalable web applications and AI-powered products.",
-      heroDescription: "Software Engineer focused on building reliable, scalable digital products from idea to deployment.",
+      seoDescription: "Ian Ale Hansyah, Full Stack Developer and PENS graduate. OLIVIA Web Technology first-place winner and KMIPN E-Government third-place winner. Explore my work.",
       viewProjects: "View Projects", contactMe: "Contact Me", selectedWork: "Selected Work", featuredProjects: "Featured Projects",
       featuredDescription: "A selection of full-stack, backend, and AI systems built around real workflows, integrations, and operational requirements.",
       viewAllProjects: "View All Projects", strip: "Engineering across product, backend, data, and AI",
@@ -44,7 +44,7 @@ export const copy = {
     nav: { home: "Beranda", projects: "Proyek", gallery: "Galeri", contact: "Kontak", talk: "Mari Berbicara", close: "Tutup menu", closeBackdrop: "Tutup latar navigasi", open: "Buka menu", explore: "JELAJAHI KARYA SAYA" },
     home: {
       heroTitle: "Full Stack Developer yang membangun aplikasi web berskala besar dan produk berbasis AI.",
-      heroDescription: "Software Engineer yang berfokus membangun produk digital yang andal dan mudah dikembangkan, dari ide hingga siap digunakan.",
+      seoDescription: "Ian Ale Hansyah, Full Stack Developer dan lulusan PENS. Juara 1 OLIVIA Web Technology dan juara 3 KMIPN E-Government. Lihat portofolio dan prestasi saya.",
       viewProjects: "Lihat Proyek", contactMe: "Hubungi Saya", selectedWork: "Karya Pilihan", featuredProjects: "Proyek Unggulan",
       featuredDescription: "Pilihan sistem full-stack, backend, dan AI yang dibangun untuk alur kerja nyata, integrasi, serta kebutuhan operasional.",
       viewAllProjects: "Lihat Semua Proyek", strip: "Membangun produk, backend, data, dan AI",
