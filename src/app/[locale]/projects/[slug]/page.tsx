@@ -59,7 +59,7 @@ export default async function LocaleProjectDetailPage({ params }: ProjectPagePro
         <ProjectCarousel projectTitle={project.title} images={carouselImages} locale={locale} />
         <div className="mx-auto w-full max-w-6xl px-4 pt-12">
           <section className="grid gap-5 py-10 md:grid-cols-[220px_1fr] md:py-14"><h2 className="text-xl font-semibold tracking-tight">{text.projects.overview}</h2><p className="max-w-3xl text-sm leading-7 text-[#b0b0b0] sm:text-base">{project.overview}</p></section>
-          <TechnologySection technologies={project.technologies} locale={locale} />
+          {project.technologies.length > 0 && <TechnologySection technologies={project.technologies} locale={locale} />}
           {sections.map((section) => <ProjectSection section={section} key={section.title} />)}
           <ProjectNavigation previous={projects[projectIndex - 1]} next={projects[projectIndex + 1]} locale={locale} />
         </div>

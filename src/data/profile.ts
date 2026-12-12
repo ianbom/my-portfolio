@@ -39,11 +39,25 @@ export const expertise = [
 
 export const experiences: Experience[] = [
   {
-    role: "Freelance Full Stack Web Developer",
-    company: "PT. Webcare Indonesia",
-    period: "December 2024 – September 2026",
+    role: "Software & AI Engineer",
+    company: "PT Petrokimia Gresik",
+    period: "November 2026 – Present",
+    location: "Gresik, Indonesia",
+    summary: "Builds software for industrial inspection, certification, and asset monitoring.",
+    highlights: [
+      "Engineered an integrated inspection monitoring platform, digitizing data for 72,000+ industrial equipment assets and 1,300+ equipment certifications to streamline inspection, monitoring, and certification processes.",
+      "Developed an AI agent that answers domain-specific questions and retrieves information about industrial equipment, inspections, and certifications through natural language interactions.",
+      "Developed 3D models of industrial plants, facilities, and equipment to support engineering visualization, asset monitoring, and industrial digitalization.",
+      "Designed and developed scalable system architectures, databases, APIs, and user interfaces to address complex industrial engineering requirements.",
+    ],
+    technologies: ["AI Agents", "3D Modeling", "APIs"],
+  },
+  {
+    role: "Full Stack Web Developer",
+    company: "PT Webcare Digital Indonesia",
+    period: "December 2024 – October 2026",
     location: "Indonesia",
-    summary: "Developing and maintaining custom business applications from requirements and process design through deployment and post-implementation support.",
+    summary: "Developed and maintained custom business applications from requirements and process design through deployment and post-implementation support.",
     highlights: ["Delivered or maintained more than five custom websites.", "Built e-commerce, booking, and internal management systems.", "Handled testing, debugging, deployment, server configuration, and maintenance."],
     technologies: ["Laravel", "React", "TypeScript", "MySQL", "Tailwind CSS", "Inertia.js"],
   },
@@ -105,9 +119,21 @@ export function getProfileContent(locale: Locale) {
       { ...expertise[3], title: "Infrastruktur dan Delivery", description: "Deployment aplikasi, konfigurasi server, layanan terkontainerisasi, object storage, pemeliharaan, dan penanganan masalah produksi." },
     ],
     experiences: [
-      { ...experiences[0], role: "Freelance Full Stack Web Developer", period: "Desember 2024 – September 2026", summary: "Mengembangkan dan memelihara aplikasi bisnis kustom, dari perumusan kebutuhan dan rancangan proses hingga deployment dan dukungan pascaimplementasi.", highlights: ["Membangun atau memelihara lebih dari lima website kustom.", "Mengembangkan sistem e-commerce, booking, dan manajemen internal.", "Menangani pengujian, debugging, deployment, konfigurasi server, dan pemeliharaan."] },
-      { ...experiences[1], period: "September 2024 – Desember 2024", summary: "Membangun alur verifikasi dana sertifikasi dosen serta API REST yang aman dan terintegrasi dengan aplikasi mobile.", highlights: ["Memangkas waktu proses verifikasi manual lebih dari 50%.", "Melakukan pengujian integrasi API, validasi, debugging, dan analisis akar masalah.", "Men-deploy server pengembangan serta menyiapkan dokumentasi API."] },
-      { ...experiences[2], period: "Juli 2024 – Desember 2024", summary: "Mengembangkan aplikasi web dan sistem manajemen klien dengan menerjemahkan kebutuhan bisnis menjadi modul, struktur data, dan integrasi.", highlights: ["Mendukung aplikasi operasional bisnis dan sistem manajemen klien.", "Berkolaborasi melalui Git dan GitHub untuk integrasi serta penyelesaian isu.", "Melakukan pengujian, deployment, pemeliharaan, dan perbaikan bertahap."] },
+      {
+        ...experiences[0],
+        period: "November 2026 – Sekarang",
+        summary: "Mengembangkan perangkat lunak untuk inspeksi, sertifikasi, dan pemantauan aset industri.",
+        highlights: [
+          "Membangun platform pemantauan inspeksi terintegrasi dan mendigitalkan data lebih dari 72.000 aset peralatan industri serta lebih dari 1.300 sertifikasi peralatan untuk mempermudah inspeksi, pemantauan, dan sertifikasi.",
+          "Mengembangkan agen AI yang menjawab pertanyaan dan mengambil informasi terkait peralatan industri, inspeksi, dan sertifikasi melalui interaksi bahasa alami.",
+          "Membuat model 3D pabrik, fasilitas, dan peralatan industri untuk mendukung visualisasi teknik, pemantauan aset, dan digitalisasi industri.",
+          "Merancang dan mengembangkan arsitektur sistem, basis data, API, serta antarmuka pengguna yang mampu menangani pertumbuhan skala dan kebutuhan teknik industri yang kompleks.",
+        ],
+        technologies: ["Agen AI", "Pemodelan 3D", "API"],
+      },
+      { ...experiences[1], period: "Desember 2024 – Oktober 2026", summary: "Mengembangkan dan memelihara aplikasi bisnis kustom, dari perumusan kebutuhan dan rancangan proses hingga deployment dan dukungan pascaimplementasi.", highlights: ["Membangun atau memelihara lebih dari lima website kustom.", "Mengembangkan sistem e-commerce, booking, dan manajemen internal.", "Menangani pengujian, debugging, deployment, konfigurasi server, dan pemeliharaan."] },
+      { ...experiences[2], period: "September 2024 – Desember 2024", summary: "Membangun alur verifikasi dana sertifikasi dosen serta API REST yang aman dan terintegrasi dengan aplikasi mobile.", highlights: ["Memangkas waktu proses verifikasi manual lebih dari 50%.", "Melakukan pengujian integrasi API, validasi, debugging, dan analisis akar masalah.", "Men-deploy server pengembangan serta menyiapkan dokumentasi API."] },
+      { ...experiences[3], period: "Juli 2024 – Desember 2024", summary: "Mengembangkan aplikasi web dan sistem manajemen klien dengan menerjemahkan kebutuhan bisnis menjadi modul, struktur data, dan integrasi.", highlights: ["Mendukung aplikasi operasional bisnis dan sistem manajemen klien.", "Berkolaborasi melalui Git dan GitHub untuk integrasi serta penyelesaian isu.", "Melakukan pengujian, deployment, pemeliharaan, dan perbaikan bertahap."] },
     ] satisfies Experience[],
     achievements: achievements.map((achievement) => ({ ...achievement, placement: achievement.placement === "3rd Place" ? "Juara III" : "Juara I" })) satisfies Achievement[],
   };

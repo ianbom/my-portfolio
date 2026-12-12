@@ -121,6 +121,52 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "ikpp",
+    title: "IKPP — Equipment Management System",
+    titleId: "IKPP — Sistem Manajemen Peralatan",
+    description: "A web application for managing equipment certificates at PT Petrokimia Gresik.",
+    descriptionId: "Aplikasi web untuk mengelola sertifikat peralatan di PT Petrokimia Gresik.",
+    fullDescription: "Developed IKPP, a web-based application for managing equipment certificates at PT Petrokimia Gresik. Designed and developed an end-to-end recertification workflow prototype.",
+    fullDescriptionId: "Mengembangkan IKPP, aplikasi web untuk mengelola sertifikat peralatan di PT Petrokimia Gresik. Merancang dan mengembangkan prototipe alur resertifikasi dari awal hingga akhir.",
+    features: [
+      "Centralized certificate records, expiration date monitoring, interactive statistical dashboards, document management, and certification history tracking.",
+      "Recertification prototype covering Service Request (SR) generation, Purchase Order (PO) management, cost estimation, vendor assignment, equipment inspections, digital checklists, corrective action tracking, and regulatory document verification.",
+    ],
+    featuresId: [
+      "Pencatatan sertifikat terpusat, pemantauan masa berlaku, dasbor statistik interaktif, pengelolaan dokumen, dan pelacakan riwayat sertifikasi.",
+      "Prototipe resertifikasi yang mencakup pembuatan Service Request (SR), pengelolaan Purchase Order (PO), estimasi biaya, penugasan vendor, inspeksi peralatan, daftar periksa digital, pelacakan tindakan korektif, serta verifikasi dokumen regulasi.",
+    ],
+    technologies: [],
+    images: [],
+    githubUrl: "",
+    demoUrl: "",
+    featured: false,
+    thumbnail: "/projects/ikpp/cover.png",
+  },
+  {
+    slug: "syspek",
+    title: "Syspek — Plant Inspection and Reliability Dashboard",
+    titleId: "Syspek — Dasbor Inspeksi dan Keandalan Pabrik",
+    description: "A centralized dashboard for plant equipment monitoring, inspection planning, and reliability.",
+    descriptionId: "Dasbor terpusat untuk pemantauan peralatan, perencanaan inspeksi, dan keandalan pabrik.",
+    fullDescription: "Contributed to the development of Syspek Dashboard, a centralized platform for plant equipment monitoring. Developed monitoring features that help inspection and reliability engineers prioritize high-risk equipment and monitor operational performance.",
+    fullDescriptionId: "Berkontribusi dalam pengembangan Syspek Dashboard, platform terpusat untuk memantau peralatan pabrik. Mengembangkan fitur pemantauan yang membantu insinyur inspeksi dan keandalan memprioritaskan peralatan berisiko tinggi serta memantau kinerja operasional.",
+    features: [
+      "Interactive 3D plant visualization, equipment tracking, inspection histories, technical documentation, and asset condition monitoring.",
+      "Risk-Based Inspection (RBI) analysis, inspection scheduling, SAP work order tracking, and field project management.",
+    ],
+    featuresId: [
+      "Visualisasi pabrik 3D interaktif, pelacakan peralatan, riwayat inspeksi, dokumentasi teknis, dan pemantauan kondisi aset.",
+      "Analisis Risk-Based Inspection (RBI), penjadwalan inspeksi, pelacakan perintah kerja di SAP, dan pengelolaan proyek lapangan.",
+    ],
+    technologies: [],
+    images: [],
+    githubUrl: "",
+    demoUrl: "",
+    featured: false,
+    thumbnail: "/projects/syspek/cover.png",
+  },
+  {
     slug: "sobat-bumi",
     title: " Sobat Bumi",
     demoCredentials: {

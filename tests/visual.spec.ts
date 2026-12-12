@@ -99,6 +99,30 @@ test("featured project thumbnails preserve full screenshots", async ({ page }) =
   expect(await featuredThumbnails.first().getAttribute("src")).toContain("q=90");
 });
 
+test("industrial experience and project screenshots render in both languages", async ({ page }) => {
+  for (const [locale, currentPeriod, previousPeriod] of [
+    ["en", "November 2026 – Present", "December 2024 – October 2026"],
+    ["id", "November 2026 – Sekarang", "Desember 2024 – Oktober 2026"],
+  ]) {
+    await page.goto(`/${locale}`);
+    const currentRole = page.locator("article").filter({ has: page.getByRole("heading", { name: "Software & AI Engineer" }) });
+    await expect(currentRole).toContainText("PT Petrokimia Gresik");
+    await expect(currentRole).toContainText(currentPeriod);
+    const previousRole = page.locator("article").filter({ has: page.getByRole("heading", { name: "Full Stack Web Developer", exact: true }) });
+    await expect(previousRole).toContainText("PT Webcare Digital Indonesia");
+    await expect(previousRole).toContainText(previousPeriod);
+
+    for (const [slug, title, feature] of [["ikpp", "IKPP", "Service Request"], ["syspek", "Syspek", "Risk-Based Inspection"]]) {
+      await page.goto(`/${locale}/projects`);
+      await page.locator(`main a[href="/${locale}/projects/${slug}"]`).first().click();
+      await expect(page.getByRole("heading", { level: 1 })).toContainText(title);
+      await expect(page.getByText(feature, { exact: false })).toBeVisible();
+      const screenshot = page.getByTestId("project-carousel").locator("img").first();
+      await expect.poll(() => screenshot.evaluate(image => image.complete && image.naturalWidth > 0)).toBe(true);
+    }
+  }
+});
+
 test("project detail renders case study content", async ({ page }) => {
   await page.goto("/projects/sobat-bumi");
   await page.waitForTimeout(300);
